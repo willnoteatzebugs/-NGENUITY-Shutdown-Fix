@@ -37,17 +37,20 @@ It introduces a shutdown guard to prevent the audio engine from being restarted 
 
 The patch is intended to preserve normal audio-engine startup during regular application use.
 
-## Building
+### Steps
 
-1. Install the .NET 10 SDK.
-2. Clone or download this repository.
-3. Obtain your own legitimate copy of `NGENUITY.dll` from your NGENUITY installation.
-4. Place it in a separate input folder.
-5. Build and run the patcher using:
+1. Download or clone this repository.
+2. Install the .NET 10 SDK.
+3. Open PowerShell in the project folder.
+4. Run this command:
 
 ```powershell
-dotnet run -- "PATH_TO_ORIGINAL_NGENUITY.dll" "PATH_TO_OUTPUT_PATCHED.dll"
+dotnet run -- "$env:LOCALAPPDATA\NGENUITY\current\NGENUITY.dll" "$env:USERPROFILE\Desktop\NGENUITY.patched.dll"
 ```
+
+5. Your patched DLL will appear on your Desktop as `NGENUITY.patched.dll`.
+
+**Important:** Back up your original DLL before replacing it. This patcher is designed for NGENUITY 3.3.1.0; other versions may not be compatible.
 
 The patcher uses Mono.Cecil to modify the assembly.
 
