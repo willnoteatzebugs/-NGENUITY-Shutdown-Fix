@@ -2,7 +2,7 @@
 Mono.Cecil patch for HyperX NGENUITY 3.3.1.0 shutdown issues
 # HyperX NGENUITY Shutdown Fix
 
-An unofficial Mono.Cecil-based patcher for HyperX NGENUITY 3.3.1.0, designed to prevent the HyperX audio engine from restarting during Windows shutdown.
+An unofficial Mono.Cecil-based patcher for HyperX NGENUITY 3.3.1.0, designed to prevent the HyperX audio engine from restarting during Windows shutdown. made with CHATGPT 
 
 ## The problem
 
